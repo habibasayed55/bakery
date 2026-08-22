@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media  (min-width:576px) and (max-width:1000px) {
+    body {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        overflow: scroll;
+    }
+    
+}
+.heroslid {
+    background-image: url(imegas/background.jpg);
+    background-size: 100% 100%;
+    height: 100vh;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+
+.navbar .logo {
+    width: 15%;
+}
+
+.navbar .logo img {
+    width: 140px;
+
+}
+
+.navbar .navlinks ul {
+    display: flex;
+
+}
+
+.navbar .navlinks ul li {
+    list-style-type: none;
+    padding: 15px;
+}
+
+.navbar .navlinks ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.heroslidwords {
+    color: white;
+    height: 70vh;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.heroslidwords h1 {
+    font-family: "Alegreya";
+    font-weight: 400;
+    font-size: 40px;
+    padding: 5px 0px;
+}
+
+.heroslidwords .p1 {
+    padding: 8px 0px;
+}
+
+.heroslidwords .p2 {
+    padding: 15px 0px;
+}
+
+.buttons {
+    margin-top: 13px;
+    text-align: center;
+
+}
+
+.btn {
+    color: azure;
+    padding: 14px 20px;
+    margin-right: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 3px;
+}
+
+.buttons .b {
+    background-color: #a18458;
+    border: none;
+}
+
+.buttons .a {
+    background-color: transparent;
+    border: none;
+}
+
+.buttons .btn:hover {
+    background-color: bisque;
+    border: 2px solid bisque;
+}
+
+.slidtow {
+    display: flex;
+   align-items:  center;
+   margin: 100px;
+   gap: 30px;
+   width: 100%;
+   flex-direction: row;
+}
+.photo {
+    width: 70%;
+        border-radius: 10px;
+        max-width: 800px;
+}
+.wordstow {
+    width: 50%;
+    position: relative;
+    top: 200px;
+    left: 50px;
+    font-size: 20px;
+}
+.wordstow h2 {
+    margin-bottom: 20px;
+    
+    
+}
+.wordstow p {
+    margin-top: 10px;
+    padding: 8px 15px;
+    display: flex;
+        height: 70vh;
+        
+        
+    
+
+
+}
